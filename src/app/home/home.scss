@@ -1,7 +1,4 @@
-.button {
-  margin: 8px;
-  width: 240px;
-}
+@use '@infragistics/igniteui-angular/theming' as *;
 
 .drop-down__scroll-container {
   max-height: 240px;
